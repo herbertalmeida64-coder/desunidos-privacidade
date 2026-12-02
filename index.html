@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Desunidos — Política de privacidade / Privacy policy</title>
+<style>body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;line-height:1.55;max-width:46rem;margin:0 auto;padding:1.25rem;color:#1d3557;background:#fff}h1{font-size:1.7rem;margin-top:2.5rem}h2{font-size:1.25rem;margin-top:2rem}h3{font-size:1.05rem}table{border-collapse:collapse;width:100%}th,td{border:1px solid #c9d3e0;padding:.45rem;text-align:left;vertical-align:top}code{background:#eef2f7;padding:0 .2rem;border-radius:3px}a{color:#1d3557}nav{font-size:.95rem}hr{border:0;border-top:1px solid #c9d3e0;margin:2.5rem 0}</style>
+</head>
+<body>
+<nav><a href="#pt-PT">Português</a> · <a href="#en">English</a></nav>
+<section lang="pt-PT" id="pt-PT">
+<h1>Política de privacidade do Desunidos</h1>
+<p>Última atualização: 2 de dezembro de 2026 · Aplica-se à app Android <code>pt.desunidos</code>, versão 1.0.0 e seguintes.</p>
+<h2>Quem é responsável</h2>
+<p>O Desunidos é desenvolvido por Herbert Junior, em Portugal. Contacto: <a href="mailto:herbert.junior@outlook.com">herbert.junior@outlook.com</a>.</p>
+<h2>Resumo</h2>
+<p>O Desunidos é um GPS para grupos de carros que viajam juntos. Não tem contas de utilizador, anúncios, ferramentas de análise de utilização nem servidor próprio. <strong>O programador não recebe nem guarda os seus dados.</strong> Para a app funcionar, alguns dados saem do telefone para os outros carros da sua sala e para os serviços de mapas indicados abaixo.</p>
+<h2>Que dados a app usa e para quê</h2>
+<h3>Localização (precisa ou aproximada)</h3>
+<ul>
+<li><strong>Para quê:</strong> mostrar o carro no mapa, calcular rotas, avisar de radares e incidentes, gravar
+ viagens e mostrar a sua posição aos outros carros da sala.
+</li>
+<li><strong>Com a app minimizada ou o ecrã apagado:</strong> a app continua a usar a localização enquanto a sua
+ notificação permanente estiver visível. Pára quando escolhe "Encerrar".
+</li>
+<li><strong>Para onde vai:</strong>
+<ul>
+<li><strong>Outros carros da sala</strong> em que entrou: posição, velocidade, rumo e o nome que escolheu, e
+ também os avisos, relatos e destinos que partilhar. Só enquanto estiver na sala.
+</li>
+<li><strong>TomTom</strong> (rotas, pesquisa, trânsito e incidentes): a origem e o destino das rotas, o texto das
+ pesquisas com a posição aproximada, e a zona da rota para os incidentes.
+</li>
+<li><strong>OpenFreeMap</strong> (mapa): a zona do mapa que está a ver.
+</li>
+<li><strong>Overpass API do OpenStreetMap</strong> (faixas e limites de velocidade): o percurso da rota.
+</li></ul>
+</li></ul>
+<h3>Microfone</h3>
+<ul>
+<li>Só é pedido quando liga a voz do grupo. A voz é enviada apenas aos carros da sala, também com a
+ app minimizada, e <strong>não é gravada</strong> pela app.
+</li>
+<li>Os comandos de voz do "Laboratório" (desligados à partida) usam o serviço de reconhecimento de
+ voz do próprio telefone, que pode enviar o áudio ao fornecedor desse serviço.
+</li></ul>
+<h3>Nome do carro</h3>
+<p>O nome que escreve é mostrado aos outros carros da sala. Pode ser qualquer nome.</p>
+<h3>Endereço IP e chave do aparelho</h3>
+<p>Os serviços acima e os outros carros da sala veem o endereço IP do telefone. A ligação entre os carros usa a biblioteca iroh: cada telefone tem uma chave pública que o identifica perante os carros da sala, e quando a ligação direta não é possível o tráfego passa, cifrado, por servidores de retransmissão públicos do projeto iroh (n0). O convite de uma sala criada por si inclui o seu endereço: partilhe-o só com quem quer na caravana.</p>
+<h2>O que fica guardado no telefone</h2>
+<p>Viagens gravadas (pontos de GPS), destinos recentes, "Casa" e "Trabalho", o nome do carro, a lista de companheiros (nomes dos carros com quem já esteve numa sala e as datas) e as definições ficam <strong>apenas no telefone</strong>. A app não faz cópias de segurança automáticas destes dados. A palavra-passe da sala nunca é guardada.</p>
+<h2>Durante quanto tempo e como apagar</h2>
+<ul>
+<li>Os dados no telefone ficam até os apagar na app (por exemplo, apagar uma viagem) ou desinstalar a app.
+</li>
+<li>O programador não tem dados seus, por isso não há nada a apagar do lado dele.
+</li>
+<li>Os outros carros da sala recebem a sua posição em direto. A app deles guarda o nome do seu carro
+ e as datas em que estiveram na mesma sala (lista "Companheiros"), mas não o seu percurso.
+</li>
+<li>A TomTom, o OpenFreeMap, o Overpass e os servidores de retransmissão do iroh tratam os pedidos
+ segundo as suas próprias políticas:
+ <a href="https://www.tomtom.com/privacy/">TomTom</a>, <a href="https://openfreemap.org/privacy/">OpenFreeMap</a>,
+ <a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap Foundation</a>, <a href="https://www.iroh.computer/">iroh / n0</a>.
+</li></ul>
+<h2>Segurança</h2>
+<p>As ligações aos serviços de mapas usam HTTPS. A ligação entre os carros é cifrada de ponta a ponta pelo iroh (QUIC) e só entra na sala quem tem o convite e a palavra-passe, e é aprovado pelo Líder.</p>
+<h2>Autorizações do Android</h2>
+<table><thead><tr><th>Autorização</th><th>Para quê</th></tr></thead><tbody>
+<tr><td>Localização (precisa e aproximada)</td><td>Mapa, navegação, radares, gravação, posição na sala</td></tr>
+<tr><td>Serviço em primeiro plano (localização, microfone)</td><td>Continuar com a app minimizada</td></tr>
+<tr><td>Microfone</td><td>Voz do grupo (opcional)</td></tr>
+<tr><td>Notificações</td><td>A notificação permanente da viagem e a próxima manobra</td></tr>
+<tr><td>Internet e estado da rede</td><td>Mapas, rotas e ligação entre carros</td></tr>
+<tr><td>Manter o processador acordado</td><td>A voz não parar com o ecrã apagado</td></tr>
+</tbody></table>
+<p>A app <strong>não</strong> pede localização em segundo plano "sempre", contactos, ficheiros, câmara nem acesso às notificações de outras apps.</p>
+<h2>Crianças</h2>
+<p>A app destina-se a condutores adultos e não é dirigida a crianças.</p>
+<h2>Os seus direitos</h2>
+<p>Ao abrigo do RGPD pode pedir informação sobre o tratamento dos seus dados. Como o programador não recebe dados seus, os pedidos de acesso ou eliminação sobre rotas e pesquisas devem ser dirigidos aos serviços indicados acima. Para qualquer dúvida: <a href="mailto:herbert.junior@outlook.com">herbert.junior@outlook.com</a>.</p>
+<h2>Alterações</h2>
+<p>Se a app passar a tratar dados de outra forma, esta política e o aviso dentro da app são atualizados antes de a nova versão ser distribuída.</p>
+</section>
+<hr>
+<section lang="en" id="en">
+<h1>Desunidos privacy policy</h1>
+<p>Last updated: 2 December 2026 · Applies to the Android app <code>pt.desunidos</code>, version 1.0.0 and later.</p>
+<h2>Who is responsible</h2>
+<p>Desunidos is developed by Herbert Junior, in Portugal. Contact: <a href="mailto:herbert.junior@outlook.com">herbert.junior@outlook.com</a>.</p>
+<h2>Summary</h2>
+<p>Desunidos is a GPS navigation app for groups of cars travelling together. It has no user accounts, no ads, no analytics and no server of its own. <strong>The developer does not receive or store your data.</strong> For the app to work, some data leaves the phone and goes to the other cars in your room and to the map services listed below.</p>
+<h2>What data the app uses and why</h2>
+<h3>Location (precise or approximate)</h3>
+<ul>
+<li><strong>Purpose:</strong> show your car on the map, calculate routes, warn about speed cameras and incidents,
+ record trips and show your position to the other cars in the room.
+</li>
+<li><strong>With the app minimised or the screen off:</strong> the app keeps using location while its ongoing
+ notification is visible. It stops when you choose "Encerrar" (Quit).
+</li>
+<li><strong>Where it goes:</strong>
+<ul>
+<li><strong>Other cars in the room</strong> you joined: position, speed, heading and the name you chose, plus
+ the notices, reports and destinations you share. Only while you are in the room.
+</li>
+<li><strong>TomTom</strong> (routing, search, traffic and incidents): route origin and destination, search text
+ with approximate position, and the route area for incidents.
+</li>
+<li><strong>OpenFreeMap</strong> (map tiles): the map area you are viewing.
+</li>
+<li><strong>OpenStreetMap Overpass API</strong> (lanes and speed limits): the route path.
+</li></ul>
+</li></ul>
+<h3>Microphone</h3>
+<ul>
+<li>Requested only when you turn on group voice. Your voice is sent only to the cars in the room,
+ also with the app minimised, and is <strong>not recorded</strong> by the app.
+</li>
+<li>The "Laboratório" voice commands (off by default) use the phone's own speech recognition
+ service, which may send audio to that service's provider.
+</li></ul>
+<h3>Car name</h3>
+<p>The name you type is shown to the other cars in the room. It can be any name.</p>
+<h3>IP address and device key</h3>
+<p>The services above and the other cars in the room can see the phone's IP address. Cars connect through the iroh library: each phone has a public key that identifies it to the cars in the room, and when a direct connection is not possible the traffic goes, encrypted, through public relay servers run by the iroh project (n0). The invite of a room you create includes your address: share it only with people you want in the group.</p>
+<h2>What is stored on the phone</h2>
+<p>Recorded trips (GPS points), recent destinations, "Home" and "Work", the car name, the companions list (names of cars you have shared a room with, and the dates) and settings are stored <strong>only on the phone</strong>. The app does not make automatic backups of this data. The room password is never stored.</p>
+<h2>Retention and deletion</h2>
+<ul>
+<li>Data on the phone stays until you delete it in the app (for example, deleting a trip) or
+ uninstall the app.
+</li>
+<li>The developer holds no data about you, so there is nothing to delete on the developer's side.
+</li>
+<li>Other cars receive your position live. Their app stores your car name and the dates you were in
+ the same room (the "Companheiros" list), but not your track.
+</li>
+<li>TomTom, OpenFreeMap, Overpass and the iroh relay servers handle requests under their own policies:
+ <a href="https://www.tomtom.com/privacy/">TomTom</a>, <a href="https://openfreemap.org/privacy/">OpenFreeMap</a>,
+ <a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap Foundation</a>, <a href="https://www.iroh.computer/">iroh / n0</a>.
+</li></ul>
+<h2>Security</h2>
+<p>Connections to the map services use HTTPS. The connection between cars is end-to-end encrypted by iroh (QUIC); only people with the invite and the password, approved by the Leader, can join a room.</p>
+<h2>Android permissions</h2>
+<table><thead><tr><th>Permission</th><th>Purpose</th></tr></thead><tbody>
+<tr><td>Location (precise and approximate)</td><td>Map, navigation, speed cameras, trip recording, position in the room</td></tr>
+<tr><td>Foreground service (location, microphone)</td><td>Keep working with the app minimised</td></tr>
+<tr><td>Microphone</td><td>Group voice (optional)</td></tr>
+<tr><td>Notifications</td><td>The ongoing trip notification and the next manoeuvre</td></tr>
+<tr><td>Internet and network state</td><td>Maps, routes and the connection between cars</td></tr>
+<tr><td>Wake lock</td><td>Voice does not stop with the screen off</td></tr>
+</tbody></table>
+<p>The app does <strong>not</strong> request "always" background location, contacts, files, camera or access to other apps' notifications.</p>
+<h2>Children</h2>
+<p>The app is intended for adult drivers and is not directed at children.</p>
+<h2>Your rights</h2>
+<p>Under the GDPR you can ask for information about the processing of your data. Because the developer receives no data about you, access or deletion requests about routes and searches should be addressed to the services listed above. Questions: <a href="mailto:herbert.junior@outlook.com">herbert.junior@outlook.com</a>.</p>
+<h2>Changes</h2>
+<p>If the app starts handling data differently, this policy and the in-app notice are updated before the new version is distributed.</p>
+</section>
+</body>
+</html>
