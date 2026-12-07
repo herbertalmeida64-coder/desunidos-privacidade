@@ -10,7 +10,7 @@
 <nav><a href="#pt-PT">Português</a> · <a href="#en">English</a></nav>
 <section lang="pt-PT" id="pt-PT">
 <h1>Política de privacidade do Desunidos</h1>
-<p>Última atualização: 2 de dezembro de 2026 · Aplica-se à app Android <code>pt.desunidos</code>, versão 1.0.0 e seguintes.</p>
+<p>Última atualização: 7 de dezembro de 2026 · Aplica-se à app Android <code>pt.desunidos</code>, versão 1.0.0 e seguintes.</p>
 <h2>Quem é responsável</h2>
 <p>O Desunidos é desenvolvido por Herbert Junior, em Portugal. Contacto: <a href="mailto:herbert.junior@outlook.com">herbert.junior@outlook.com</a>.</p>
 <h2>Resumo</h2>
@@ -48,7 +48,21 @@
 <h3>Nome do carro</h3>
 <p>O nome que escreve é mostrado aos outros carros da sala. Pode ser qualquer nome.</p>
 <h3>Endereço IP e chave do aparelho</h3>
-<p>Os serviços acima e os outros carros da sala veem o endereço IP do telefone. A ligação entre os carros usa a biblioteca iroh: cada telefone tem uma chave pública que o identifica perante os carros da sala, e quando a ligação direta não é possível o tráfego passa, cifrado, por servidores de retransmissão públicos do projeto iroh (n0). O convite de uma sala criada por si inclui o seu endereço: partilhe-o só com quem quer na caravana.</p>
+<p>Os serviços acima e os outros carros da sala veem o endereço IP do telefone. A ligação entre os carros usa a biblioteca iroh: cada telefone tem uma chave pública que o identifica perante os carros da sala. Essa chave fica guardada no telefone e é sempre a mesma, por isso identifica o aparelho de sala para sala.</p>
+<p>Enquanto estiver numa sala (como Líder ou como Membro), e só nesse tempo:</p>
+<ul>
+<li>o telefone mantém uma ligação a um servidor de retransmissão público do projeto iroh (n0), que
+ fica a saber o endereço IP e a chave pública do telefone. Quando a ligação direta entre os carros
+ não é possível, o tráfego da sala passa por esse servidor, cifrado: o n0 não vê posições nem voz;
+</li>
+<li>a chave pública do telefone e a forma de o contactar (o servidor de retransmissão e, conforme a
+ rede, o endereço IP) são publicadas num diretório público do n0 (<code>dns.iroh.link</code>), para os outros
+ carros o encontrarem. Qualquer pessoa que conheça a chave pode consultar esse registo;
+</li>
+<li>a biblioteca pode pedir ao router da rede onde está (por exemplo, a Wi-Fi de casa) que abra uma
+ porta, para os carros se ligarem diretamente.
+</li></ul>
+<p>Pouco depois de sair da sala a ligação ao n0 fecha. O convite de uma sala criada por si inclui a chave e o endereço do seu telefone: partilhe-o só com quem quer na caravana.</p>
 <h2>O que fica guardado no telefone</h2>
 <p>Viagens gravadas (pontos de GPS), destinos recentes, "Casa" e "Trabalho", o nome do carro, a lista de companheiros (nomes dos carros com quem já esteve numa sala e as datas) e as definições ficam <strong>apenas no telefone</strong>. A app não faz cópias de segurança automáticas destes dados. A palavra-passe da sala nunca é guardada.</p>
 <h2>Durante quanto tempo e como apagar</h2>
@@ -87,7 +101,7 @@
 <hr>
 <section lang="en" id="en">
 <h1>Desunidos privacy policy</h1>
-<p>Last updated: 2 December 2026 · Applies to the Android app <code>pt.desunidos</code>, version 1.0.0 and later.</p>
+<p>Last updated: 7 December 2026 · Applies to the Android app <code>pt.desunidos</code>, version 1.0.0 and later.</p>
 <h2>Who is responsible</h2>
 <p>Desunidos is developed by Herbert Junior, in Portugal. Contact: <a href="mailto:herbert.junior@outlook.com">herbert.junior@outlook.com</a>.</p>
 <h2>Summary</h2>
@@ -125,7 +139,21 @@
 <h3>Car name</h3>
 <p>The name you type is shown to the other cars in the room. It can be any name.</p>
 <h3>IP address and device key</h3>
-<p>The services above and the other cars in the room can see the phone's IP address. Cars connect through the iroh library: each phone has a public key that identifies it to the cars in the room, and when a direct connection is not possible the traffic goes, encrypted, through public relay servers run by the iroh project (n0). The invite of a room you create includes your address: share it only with people you want in the group.</p>
+<p>The services above and the other cars in the room can see the phone's IP address. Cars connect through the iroh library: each phone has a public key that identifies it to the cars in the room. The key is stored on the phone and stays the same, so it identifies the device from room to room.</p>
+<p>While you are in a room (as Leader or Member), and only then:</p>
+<ul>
+<li>the phone keeps a connection to a public relay server run by the iroh project (n0), which learns
+ the phone's IP address and public key. When the cars cannot connect directly, the room's traffic
+ goes through that server, encrypted: n0 does not see positions or voice;
+</li>
+<li>the phone's public key and how to reach it (the relay server and, depending on the network, the
+ IP address) are published in a public n0 directory (<code>dns.iroh.link</code>) so the other cars can find
+ it. Anyone who knows the key can look up that record;
+</li>
+<li>the library may ask the router of the network you are on (for example, your home Wi-Fi) to open
+ a port, so the cars can connect directly.
+</li></ul>
+<p>Shortly after you leave the room the connection to n0 is closed. The invite of a room you create includes your phone's key and address: share it only with people you want in the group.</p>
 <h2>What is stored on the phone</h2>
 <p>Recorded trips (GPS points), recent destinations, "Home" and "Work", the car name, the companions list (names of cars you have shared a room with, and the dates) and settings are stored <strong>only on the phone</strong>. The app does not make automatic backups of this data. The room password is never stored.</p>
 <h2>Retention and deletion</h2>
