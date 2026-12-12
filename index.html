@@ -14,7 +14,7 @@
 <h2>Quem é responsável</h2>
 <p>O Desunidos é desenvolvido por Herbert Junior, em Portugal. Contacto: <a href="mailto:herbert.junior@outlook.com">herbert.junior@outlook.com</a>.</p>
 <h2>Resumo</h2>
-<p>O Desunidos é um GPS para grupos de carros que viajam juntos. Não tem contas de utilizador, anúncios, ferramentas de análise de utilização nem servidor próprio. <strong>O programador não recebe nem guarda os seus dados.</strong> Para a app funcionar, alguns dados saem do telefone para os outros carros da sua sala e para os serviços de mapas indicados abaixo.</p>
+<p>O Desunidos é um GPS para grupos de carros que viajam juntos. Não tem contas de utilizador, anúncios, ferramentas de análise de utilização nem servidor próprio (a única exceção são os dados de diagnóstico que o leitor de código QR da Google pode enviar à Google — ver «Leitura do código QR do convite»). <strong>O programador não recebe nem guarda os seus dados.</strong> Para a app funcionar, alguns dados saem do telefone para os outros carros da sua sala e para os serviços de mapas indicados abaixo.</p>
 <h2>Que dados a app usa e para quê</h2>
 <h3>Localização (precisa ou aproximada)</h3>
 <ul>
@@ -27,7 +27,9 @@
 <li><strong>Para onde vai:</strong>
 <ul>
 <li><strong>Outros carros da sala</strong> em que entrou: posição, velocidade, rumo e o nome que escolheu, e
- também os avisos, relatos e destinos que partilhar. Só enquanto estiver na sala.
+ também os avisos, relatos e destinos que partilhar. Só enquanto estiver na sala. Se for o
+ Líder, quem entra recebe também o <strong>percurso que fez desde que abriu a sala</strong> (até 500 pontos),
+ para ver por onde a caravana passou.
 </li>
 <li><strong>TomTom</strong> (rotas, pesquisa, trânsito e incidentes): a origem e o destino das rotas, o texto das
  pesquisas com a posição aproximada, e a zona da rota para os incidentes.
@@ -91,7 +93,7 @@
 <tr><td>Serviço em primeiro plano (localização, microfone)</td><td>Continuar com a app minimizada</td></tr>
 <tr><td>Microfone</td><td>Voz do grupo (opcional)</td></tr>
 <tr><td>Notificações</td><td>A notificação permanente da viagem e a próxima manobra</td></tr>
-<tr><td>Internet e estado da rede</td><td>Mapas, rotas e ligação entre carros</td></tr>
+<tr><td>Internet, estado da rede e estado do Wi-Fi</td><td>Mapas, rotas e ligação entre carros (o estado do Wi-Fi é pedido pela biblioteca da ligação, o iroh, para escolher o melhor caminho)</td></tr>
 <tr><td>Manter o processador acordado</td><td>A voz não parar com o ecrã apagado</td></tr>
 <tr><td>Acesso a notificações (opcional, dado nas definições do Android)</td><td>Só para ver e comandar a música que outra app toca</td></tr>
 </tbody></table>
@@ -110,7 +112,7 @@
 <h2>Who is responsible</h2>
 <p>Desunidos is developed by Herbert Junior, in Portugal. Contact: <a href="mailto:herbert.junior@outlook.com">herbert.junior@outlook.com</a>.</p>
 <h2>Summary</h2>
-<p>Desunidos is a GPS navigation app for groups of cars travelling together. It has no user accounts, no ads, no analytics and no server of its own. <strong>The developer does not receive or store your data.</strong> For the app to work, some data leaves the phone and goes to the other cars in your room and to the map services listed below.</p>
+<p>Desunidos is a GPS navigation app for groups of cars travelling together. It has no user accounts, no ads, no analytics and no server of its own (the only exception is the diagnostic data that Google's QR code reader may send to Google — see "Reading the invite QR code"). <strong>The developer does not receive or store your data.</strong> For the app to work, some data leaves the phone and goes to the other cars in your room and to the map services listed below.</p>
 <h2>What data the app uses and why</h2>
 <h3>Location (precise or approximate)</h3>
 <ul>
@@ -123,7 +125,9 @@
 <li><strong>Where it goes:</strong>
 <ul>
 <li><strong>Other cars in the room</strong> you joined: position, speed, heading and the name you chose, plus
- the notices, reports and destinations you share. Only while you are in the room.
+ the notices, reports and destinations you share. Only while you are in the room. If you are the
+ Leader, people who join also receive <strong>the route you drove since you opened the room</strong> (up to
+ 500 points), so they can see where the convoy went.
 </li>
 <li><strong>TomTom</strong> (routing, search, traffic and incidents): route origin and destination, search text
  with approximate position, and the route area for incidents.
@@ -187,7 +191,7 @@
 <tr><td>Foreground service (location, microphone)</td><td>Keep working with the app minimised</td></tr>
 <tr><td>Microphone</td><td>Group voice (optional)</td></tr>
 <tr><td>Notifications</td><td>The ongoing trip notification and the next manoeuvre</td></tr>
-<tr><td>Internet and network state</td><td>Maps, routes and the connection between cars</td></tr>
+<tr><td>Internet, network state and Wi-Fi state</td><td>Maps, routes and the connection between cars (Wi-Fi state is requested by the connection library, iroh, to pick the best path)</td></tr>
 <tr><td>Wake lock</td><td>Voice does not stop with the screen off</td></tr>
 <tr><td>Notification access (optional, given in Android settings)</td><td>Only to show and control the music another app plays</td></tr>
 </tbody></table>
