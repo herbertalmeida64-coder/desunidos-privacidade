@@ -41,8 +41,13 @@
 </li></ul>
 <h3>Microfone</h3>
 <ul>
-<li>Só é pedido quando liga a voz do grupo. A voz é enviada apenas aos carros da sala, também com a
- app minimizada, e <strong>não é gravada</strong> pela app.
+<li>É pedido quando liga a voz do grupo ou quando grava a sua voz para as instruções. A voz do grupo é
+ enviada apenas aos carros da sala, também com a app minimizada, e <strong>não é gravada</strong> pela app.
+</li>
+<li><strong>Voz das instruções gravada por si</strong> (opcional, Menu → Navegação → Voz das instruções): cada frase
+ que grava fica <strong>só neste telefone</strong>, na pasta privada da app, até a apagar ou desinstalar a app.
+ Não é enviada a ninguém. Só sai do telefone se a <strong>exportar</strong> e escolher para onde (por exemplo
+ para a enviar a um amigo); uma voz que importa é lida a partir do ficheiro que escolher.
 </li>
 <li>Os comandos de voz do "Laboratório" (desligados à partida) usam o serviço de reconhecimento de
  voz do próprio telefone, que pode enviar o áudio ao fornecedor desse serviço.
@@ -91,7 +96,7 @@
 <table><thead><tr><th>Autorização</th><th>Para quê</th></tr></thead><tbody>
 <tr><td>Localização (precisa e aproximada)</td><td>Mapa, navegação, radares, gravação, posição na sala</td></tr>
 <tr><td>Serviço em primeiro plano (localização, microfone)</td><td>Continuar com a app minimizada</td></tr>
-<tr><td>Microfone</td><td>Voz do grupo (opcional)</td></tr>
+<tr><td>Microfone</td><td>Voz do grupo e gravar a sua voz para as instruções (ambos opcionais)</td></tr>
 <tr><td>Notificações</td><td>A notificação permanente da viagem e a próxima manobra</td></tr>
 <tr><td>Internet, estado da rede e estado do Wi-Fi</td><td>Mapas, rotas e ligação entre carros (o estado do Wi-Fi é pedido pela biblioteca da ligação, o iroh, para escolher o melhor caminho)</td></tr>
 <tr><td>Manter o processador acordado</td><td>A voz não parar com o ecrã apagado</td></tr>
@@ -139,8 +144,15 @@
 </li></ul>
 <h3>Microphone</h3>
 <ul>
-<li>Requested only when you turn on group voice. Your voice is sent only to the cars in the room,
- also with the app minimised, and is <strong>not recorded</strong> by the app.
+<li>Requested when you turn on group voice or when you record your own voice for the directions.
+ Group voice is sent only to the cars in the room, also with the app minimised, and is **not
+ recorded** by the app.
+</li>
+<li><strong>Your own recorded voice for the directions</strong> (optional, Menu → Navegação → Voz das instruções):
+ each phrase you record stays <strong>only on this phone</strong>, in the app's private folder, until you delete
+ it or uninstall the app. It is not sent to anyone. It only leaves the phone if you <strong>export</strong> it and
+ choose where to (for example, to send it to a friend); a voice you import is read from the file you
+ choose.
 </li>
 <li>The "Laboratório" voice commands (off by default) use the phone's own speech recognition
  service, which may send audio to that service's provider.
@@ -189,7 +201,7 @@
 <table><thead><tr><th>Permission</th><th>Purpose</th></tr></thead><tbody>
 <tr><td>Location (precise and approximate)</td><td>Map, navigation, speed cameras, trip recording, position in the room</td></tr>
 <tr><td>Foreground service (location, microphone)</td><td>Keep working with the app minimised</td></tr>
-<tr><td>Microphone</td><td>Group voice (optional)</td></tr>
+<tr><td>Microphone</td><td>Group voice and recording your own voice for the directions (both optional)</td></tr>
 <tr><td>Notifications</td><td>The ongoing trip notification and the next manoeuvre</td></tr>
 <tr><td>Internet, network state and Wi-Fi state</td><td>Maps, routes and the connection between cars (Wi-Fi state is requested by the connection library, iroh, to pick the best path)</td></tr>
 <tr><td>Wake lock</td><td>Voice does not stop with the screen off</td></tr>
